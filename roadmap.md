@@ -54,7 +54,7 @@ Milestone 2 (started 4/4/22)
 
 - [ ] Template literals `` (equivalent to `$""` + multiline support in c#)
 - [ ] Replace `#` with `.length`, free # for other uses
-- [ ] Ditch Moonsharp’s `| lambda |` syntax, free pipe for bitwise & implement bitwise operators
+- [x] Ditch Moonsharp’s `| lambda |` syntax, free pipe for bitwise & implement bitwise operators
 - [ ] Nill coalescing operators
   
   - [x] `??=` (nill coalescing assignment)
@@ -66,7 +66,7 @@ Milestone 2 (started 4/4/22)
   - [x] `??` (nill coalescing)
   
   - [ ] `?!` (inverse nill coalescing)
-- [ ] `null` as alias for `nill`
+- [x] `null` as alias for `nil`
 - [ ] `this` as alias for `self`
 
 Backlog
