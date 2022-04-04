@@ -57,6 +57,8 @@ Milestone 2 (started 4/4/22)
 - [ ] Nill coalescing operators
   
   - [x] `??=` (nill coalescing assignment)
+
+  - [ ] `?!=` (inverse nill coalescing assignment)
   
   - [ ] `?.` (nill coalescing member access)
   
