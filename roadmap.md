@@ -49,7 +49,6 @@ Milestone 1 (completed 4/1/22)
 - [x] Increment/Decrement shorthand. CLike only, breaks Lua comments
 
 
-
 Milestone 2 (started 4/4/22)
 
 - [ ] Template literals `` (equivalent to `$""` + multiline support in c#)
@@ -69,8 +68,13 @@ Milestone 2 (started 4/4/22)
 - [x] `null` as alias for `nil`
 - [ ] `this` as alias for `self`
 
+Milestone 3 (in planning)
+
+- [ ] declaration hoisting
+- [ ] implicit "self/this" spec TBD
+- [ ] self call with dot instead of double colon
+
 Backlog
 - try/catch
 - class syntax, oop extensions
 - razor-esque syntax, Moonsharp.Templating assembly. See [Razor like templating proposal](razor_like_templating_proposal) for details
-- declaration hoisting  (attempted in #7, failed with local/global interop)
