@@ -58,7 +58,7 @@ Milestone 2 (started 4/4/22)
   
   - [x] `??=` (nill coalescing assignment)
 
-  - [ ] `?!=` (inverse nill coalescing assignment)
+  - [x] `?!=` (inverse nill coalescing assignment)
   
   - [ ] `?.` (nill coalescing member access)
   
@@ -66,9 +66,9 @@ Milestone 2 (started 4/4/22)
   
   - [x] `??` (nill coalescing)
   
-  - [ ] `?!` (inverse nill coalescing)
+  - [x] `?!` (inverse nill coalescing)
 - [x] `null` as alias for `nil`
-- [ ] `this` as alias for `self`
+- [x] `this` as alias for `self`
 
 Milestone 3 (in planning)
 
