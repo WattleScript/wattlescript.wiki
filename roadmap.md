@@ -51,7 +51,7 @@
 
 ## Milestone 2 (started 4/4/22)
 
-- [ ] Template literals `` (equivalent to `$""` + multiline support in c#)
+- [x] Template literals `` (equivalent to `$""` + multiline support in c#)
 - [x] Replace `#` with `.length`, free # for other uses
 - [x] Ditch Moonsharp’s `| lambda |` syntax, free pipe for bitwise & implement bitwise operators
 - [x] Nill coalescing operators
