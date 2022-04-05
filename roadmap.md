@@ -49,7 +49,7 @@
 - [x] Increment/Decrement shorthand. CLike only, breaks Lua comments
 
 
-## Milestone 2 (started 4/4/22)
+## Milestone 2 (completed 4/5/22)
 
 - [x] Template literals `` (equivalent to `$""` + multiline support in c#)
 - [x] Replace `#` with `.length`, free # for other uses
