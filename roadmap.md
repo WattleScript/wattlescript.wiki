@@ -72,7 +72,7 @@
 
 ## Milestone 3 (in planning)
 
-- [ ] declaration hoisting
+- [ ] declaration hoisting. Spec TBD
 - [ ] implicit "self/this". Spec in draft, see [Implicit this proposal](implicit_this_proposal) for details
 - [ ] self call with dot instead of double colon. Spec TBD
 
