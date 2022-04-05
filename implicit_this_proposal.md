@@ -15,7 +15,7 @@ Account = {
 print(Account.withdraw(40)) // prints 60
 ```
 
-Currently, we would need to either pass a reference to `Account` explicitely as a param or use `Account::withdraw` & declare function withdraw via `:` notation.
+Currently, we would need to either pass a reference to `Account` explicitely as a param or use `Account::withdraw` & declare function `withdraw` via `:` notation.
 
 It is for a consideration whether to implement this via prepending `this` in existing `BuildArgumentList` or to use a different mechanism.
 
