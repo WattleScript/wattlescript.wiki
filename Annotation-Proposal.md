@@ -12,13 +12,14 @@ To specify annotations for a chunk, use `@@` instead of `@` to attach it to the 
 @@meta 1.0
 
 @functionmeta "string"
+@meta2 { hello: 'world' }
 function hello()
 {
 
 }
 ```
 
-This will add the annotation `meta` with value `1.0` to the chunk, and the annotation `functionmeta` with value `"string"` to the `hello()` function.
+This will add the annotation `meta` with value `1.0` to the chunk, and the annotation `functionmeta` with value `"string"` to the `hello()` function. `meta2` on the function will contain a table with the data `hello = world`
 
 ## Directives
 
