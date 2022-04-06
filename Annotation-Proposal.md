@@ -4,25 +4,25 @@ Annotations are values stored in chunks and function definitions accessed throug
 
 ## Writing Annotations
 
-Annotations for chunks will be specified in code with `@name value`, the name immediately following the @ symbol, and the value being the rest of the source line after the first encountered whitespace.
+Annotations for functions will be specified in code with `@name value`, the name immediately following the @ symbol, and the value being a valid expression that can be evaluated at compile time. These include string literals, numbers, booleans, and tables with values consisting of those types.  
 
-Annotations for functions will be similar, but be specified with `@@` at the start of the line. These annotations will be stored with the next function definition. It will be illegal to have `@@` hanging at the end of a source file, this will throw a compiler error.
+To specify annotations for a chunk, use `@@` instead of `@` to attach it to the compile unit.
 
 ```
-@meta one
+@@meta 1.0
 
-@@functionmeta two words
+@functionmeta "string"
 function hello()
 {
 
 }
 ```
 
-This will add the annotation `meta:one` to the chunk, and the annotation `functionmeta:two words` to the `hello()` function.
+This will add the annotation `meta` with value `1.0` to the chunk, and the annotation `functionmeta` with value `"string"` to the `hello()` function.
 
 ## Directives
 
-Chunk-level annotations may also be specified as compiler directives. ScriptOptions will contain a directives property with a list of keywords. If a directive keyword is matched by the compiler, the following text will become the value of an annotation until either a semicolon or a new line is reached.
+Chunk-level annotations may also be specified as compiler directives. ScriptOptions will contain a directives property with a list of keywords. If a directive keyword is matched by the compiler, the following text will become the value of an annotation until either a semicolon or any whitespace is reached. This is stored as a string literal.
 
 ```cs
 //Script Options
@@ -75,9 +75,9 @@ public ClosureAnnotation[] Annotations { get; private set; }
 public class ClosureAnnotation
 {
     public string Name { get; private set; }
-    public string Value { get; private set; }
+    public DynValue Value { get; private set; }
     
-    public ClosureAnnotation(string name, string value)
+    public ClosureAnnotation(string name, DynValue value)
     {
         Name = name;
         Value = value
