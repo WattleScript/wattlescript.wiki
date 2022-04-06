@@ -46,7 +46,7 @@
 - [ ] declaration hoisting.
 - [ ] implicit "self/this". Spec in draft, see [Implicit this proposal](implicit_this_proposal) for details
 - [ ] self call with dot instead of double colon. Specced in implicit "self/this".
-- [ ] "use/using" directive (a special annotation)
+- [ ] annotations. See [Annotation proposal](Annotation-Proposal) for details.
 
 ## Backlog
 - try/catch
