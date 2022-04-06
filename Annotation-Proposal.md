@@ -20,21 +20,44 @@ function hello()
 
 This will add the annotation `meta:one` to the chunk, and the annotation `functionmeta:two words` to the `hello()` function.
 
+## Directives
+
+Chunk-level annotations may also be specified as compiler directives. ScriptOptions will contain a directives property with a list of keywords. If a directive keyword is matched by the compiler, the following text will become the value of an annotation until either a semicolon or a new line is reached.
+
+```cs
+//Script Options
+List<string> Directives { get; set; }
+
+//Example
+script.Options.Directives.Add("using");
+
+DynValue v = script.LoadString("using A.B.C;");
+
+Console.WriteLine(v.Closure.Annotations[0].Name); //"using"
+Console.WriteLine(v.Closure.Annotations[0].Value); //"A.B.C"
+```
+
 ## Enabling Annotations
 
 ScriptOptions will contain an instance of `IAnnotationPolicy`, an interface defined by:
 
 ```cs
+public enum AnnotationResult
+{
+    Allow,
+    Ignore,
+    Error
+}
 public interface IAnnotationPolicy
 {
-    bool ErrorOnDisallowed { get; }
-    bool IsAnnotationAllowed(string name);
+    AnnotationResult OnChunkAnnotation(string name, string value);
+    AnnotationResult OnFunctionAnnotation(string name, string value);
 }
 ```
 
-`IsAnnotationAllowed` will control whether or not an annotation is stored by the compiler, based on the name provided.  If an annotation is not allowed, and `ErrorOnDisallowed` is set to `true` a compiler error will be thrown. This allows consumers to protect against typos in annotations.
+`OnChunkAnnotation` and `OnFunctionAnnotation` control the compiler's behaviour when encountering an annotation. A result of `Allow` will store the annotation in the bytecode, `Ignore` will not store the annotation, and `Error` will throw a compiler error. 
 
-Three default policies will be implemented, `AnnotationPolicies.Allow`, `AnnotationPolicies.Ignore`, `AnnotationPolicies.Error`. These will allow all annotations, ignore all annotations, or error on any annotation respectively. The default value will be set to `Allow`.
+Three default policies will be implemented, `AnnotationPolicies.Allow`, `AnnotationPolicies.Ignore`, `AnnotationPolicies.Error`. These will store all annotations, ignore all annotations, or error on any annotation respectively. The default value will be set to `Allow`.
 
 Loading from bytecode will bypass the annotation policy as it only controls the compiler.
 
