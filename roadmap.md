@@ -53,3 +53,4 @@
 - try/catch
 - class syntax, oop extensions
 - razor-esque syntax, Moonsharp.Templating assembly. See [Razor like templating proposal](razor_like_templating_proposal) for details
+- enums
