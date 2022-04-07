@@ -41,13 +41,13 @@
 - [x] `null` as alias for `nil`
 - [x] `this` as alias for `self`
 
-## Milestone 3 (in planning)
+## Milestone 3
 
 - [ ] declaration hoisting.
 - [ ] implicit "self/this". Spec in draft, see [Implicit this proposal](implicit_this_proposal) for details
 - [ ] self call with dot instead of double colon. Specced in implicit "self/this".
-- [ ] annotations. See [Annotation proposal](Annotation-Proposal) for details.
-- [ ] default params. See [#18](../pull/18)
+- [x] annotations. See [Annotation proposal](Annotation-Proposal) for details.
+- [x] default params. See [#18](../pull/18)
 
 ## Backlog
 - try/catch
