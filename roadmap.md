@@ -41,7 +41,7 @@
 - [x] `null` as alias for `nil`
 - [x] `this` as alias for `self`
 
-## Milestone 3
+## Milestone 3 (started 4/6/22)
 
 - [x] declaration hoisting.
 - [ ] implicit "self/this". Spec in draft, see [Implicit this proposal](implicit_this_proposal) for details
