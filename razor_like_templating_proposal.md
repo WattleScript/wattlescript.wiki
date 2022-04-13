@@ -254,3 +254,16 @@ There are three ways to transition from a code block to plaintext:
    ```html
    <div>10</div>
    ```
+
+## Comments (section added 4/13/22)
+Multiline omments can be added via `@* *@` and can't be nested. Unlike HTML comments these won't render in the final template and are a shorthand for:
+
+```
+@* My comment *@
+```
+= 
+```
+@{
+  /*My comment*/
+}
+```
