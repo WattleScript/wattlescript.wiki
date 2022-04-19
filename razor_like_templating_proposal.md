@@ -257,7 +257,7 @@ There are three ways to transition from a code block to plaintext:
    ```
 
 ## Comments (section added 4/13/22)
-Multiline omments can be added via `@* *@` and can't be nested. Unlike HTML comments these won't render in the final template and are a shorthand for:
+Multiline comments can be added via `@* *@` and can't be nested. Unlike HTML comments these won't render in the final template and are a shorthand for:
 
 ```
 @* My comment *@
@@ -268,3 +268,26 @@ Multiline omments can be added via `@* *@` and can't be nested. Unlike HTML comm
   /*My comment*/
 }
 ```
+
+## Explicit escape transition (section added 4/20/22)
+To allow for easy integration of `<script>` and `<style>` tags and explicit escape transition exists. It is similar to the explicit transition but with added bang directly after `@` (no whitespace allowed in between). 
+
+```
+@! {
+
+}
+```
+
+Any text within an explicit escape transition ignores further control characters `@` and treats them as a part of normal text.
+
+```
+@! {
+<style>
+@media (max-width: 768px) {
+
+}
+</style>
+}
+```
+
+here `@media` would normally mean "render content of variable `media`" but it is ignored.
