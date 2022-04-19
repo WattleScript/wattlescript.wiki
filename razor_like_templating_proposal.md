@@ -226,6 +226,7 @@ There are three ways to transition from a code block to plaintext:
    }
    @while (i < 2) {
        <div>@i</div>
+       i++
    }
    ```
 
