@@ -270,7 +270,7 @@ Multiline comments can be added via `@* *@` and can't be nested. Unlike HTML com
 ```
 
 ## Explicit escape expression (section added 4/20/22)
-To allow for easy integration of `<script>` and `<style>` tags and explicit escape transition exists. It is similar to the explicit transition but with added bang directly after `@` (no whitespace allowed in between). 
+To allow for easy integration of `<script>` and `<style>` tags an explicit escape expression exists. It is similar to the explicit transition but with added bang directly after `@` (no whitespace allowed in between). 
 
 ```
 @! {
