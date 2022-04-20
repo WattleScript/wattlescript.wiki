@@ -45,12 +45,12 @@
 
 - [x] declaration hoisting.
 - [ ] implicit "self/this". Spec in draft, see [Implicit this proposal](implicit_this_proposal) for details
-- [ ] self call with dot instead of double colon. Specced in implicit "self/this".
+- [x] self call with dot instead of double colon. Specced in implicit "self/this".
 - [x] annotations. See [Annotation proposal](Annotation-Proposal) for details.
 - [x] default params. See [#18](../pull/18)
 
 ## Milestone 4 (in planning)
-- [ ] switch
+- [x] switch
 - [ ] razor-esque syntax, Moonsharp.Templating assembly. See [Razor like templating proposal](razor_like_templating_proposal) for details
 
 ## Backlog
