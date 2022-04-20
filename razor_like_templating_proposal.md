@@ -159,7 +159,7 @@ There are three ways to transition from a code block to plaintext:
 
 ## Keywords
 
-1. `@if`, `elseif`, `else if`, `else`
+1. `@if`, `elseif`, `else if`, `else`, `@switch`
 
    ```razor
    @if (10 > 5) {
