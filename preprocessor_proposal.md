@@ -70,7 +70,7 @@ Parentheses around expression in `#if`, `#elif`, `#elseif` and `#else if` can be
 #if DEBUG
 ```
 
-Multiple branches can be added to the `#if` directive via `#elif`, `#else if`, `#else if` and `#else`. Alia `#elif` is introduced due to it's usage in C# and C. `#if` directive has to end with a `#endif` directive. If no such directive is found it results in a throw.
+Multiple branches can be added to the `#if` directive via `#elif`, `#else if`, `#else if` and `#else`. Alias `#elif` is introduced due to it's usage in C# and C. `#if` directive has to end with a `#endif` directive. If no such directive is found it results in a throw.
 
 ## Errors and warnings
 - `#error`
