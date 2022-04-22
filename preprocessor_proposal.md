@@ -152,6 +152,22 @@ Only the `name` part is mandatory.
 
 All arguments have to be a simple literals `true`, `false`, a double like `-1` or `3.14` or a string enclosed with single or double quotes like `'yes'`, `"no"`. Pragmas unknown to the interpreter are still validated via the hook mechanism so the executing application can use it for side effects. If the executing application provides no pragmas validation implementation we treat all pragmas as allowed by default.
 
+Pragma handlers are set from `ScriptOptions` and both sync and async versions are supported. If both are supplied then sync option is ignored and async option is used to resolve pragmas.
+```cs
+ScriptOptions.PragmaHandler // bool f(string name, params object[] args)
+ScriptOptions.PragmaHandlerAsync // async Task<bool> f(string name, params object[] args)
+```
+
+## Exit
+- `#exit`
+
+This directive can be used to immediatly abort the precomilation and subsequently the compilation as well. Optionally a message can be included, enclosed is a single or double quotes.
+
+```cs
+#if LANGVER < 5
+    #exit "To run this script WattleScript 5 or newer is required"
+#endif
+```
 
 ## Predefined symbols
 - `#LANGVER` - a double corresponding to the WattleScript NuGet version installed on the executing system. Example values: `1.2` or `5`.
