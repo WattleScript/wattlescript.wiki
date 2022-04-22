@@ -155,6 +155,6 @@ All arguments have to be a simple literals `true`, `false`, a double like `-1` o
 
 ## Predefined symbols
 - `#LANGVER` - a double corresponding to the WattleScript NuGet version installed on the executing system. Example values: `1.2` or `5`.
-- `#DEBUG`- a bool indicating whether the script is to be compiled in debug or release modes. `true/false`
+- `#DEBUG`- a bool indicating whether the script is to be compiled in debug or release mode. `true/false`
 
 We allow redefining these symbols. `#LANGVER 10` will force the symbol to hold value `10`.
