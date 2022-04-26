@@ -1,7 +1,7 @@
 # Preprocessor proposal
 
 ## Symbols
-Symbols are essentially global variables. The same rules for a naming of symbols applies as for global variables. Values are either `bool`, `string` or `double`. 
+Symbols are essentially global variables available only in the preprocessor scope. The same rules applies for naming of symbols as for global variables. Values are either `bool`, `string` or `double`. 
 
 ## Defining symbols
 - `#define` - defines a symbol
@@ -48,7 +48,7 @@ A block *(zero or more lines of code) between `#if` and `#endif` will be compile
 #endif
 ```
 
-Comparing operators `>`, `>=`, `<`, `<=` can be used in `#if`'s expression, `==`, `!=` (non)equivalance comparing operators and finally `!`, `||` and `&&` operators are supported.
+Comparison operators `>`, `>=`, `<`, `<=`, `==`, `!=` can be used in `#if`'s expression, logical `!`, `||` and `&&` operators are also supported.
 
 ```cs
 #if 2 + 2 > 5 // this is illegal, will throw. We don't support arithmetical operators such as + in the preprocessor
@@ -84,11 +84,9 @@ To throw errors `#error` is used. An optional message can be included in `#error
 #endif          
 ```
 
-**TBD: do we allow omitting "", '' around string literals here?**
+If no rhs is provided an interpreter will throw a default message with line number on which the error was raised.
 
-If no rhs is provided an interpreter will throw a default message with line on which the error was raised.
-
-`#warning` work similarly expect insead of throwing an error a warning is produced. A mechanism for warning is not yet well specced in WattleScript but when `ScriptOptions.ParserErrorMode` is set to `ParserErrorModes.Report` a messages with type warnings can be produced.  
+`#warning` work similarly expect insead of throwing an error a warning is produced. A warnings mechanism is not yet well specced in WattleScript but when `ScriptOptions.ParserErrorMode` is set to `ParserErrorModes.Report`, messages with type `warning` can be produced.  
 _It is yet to decide how to do this when parsing is aborted after the first error._
 
 ## Parser directives
@@ -99,20 +97,20 @@ _It is yet to decide how to do this when parsing is aborted after the first erro
 #### 1. `#line LINE_NUMBER "FILENAME"?`
 `LINE_NUMBER` has to be an integer greater than 0 or a special literal. Known special literals are:
     - `default` - line numbering  mode is set to native
-    - anything other is invalid and throws  
+    - anything other is an invalid special and throws  
 
 After `LINE_NUMBER` a `FILENAME` string enclosed in double or single quotes can be included. This is purely for debugging purposes.
 
 ```cs
-1. #line 200
+1. #line 200 "RenamedFile"
 2. var a = = 
 3. local b = =
 4. #line default
 5. var c = =
 
-// Unexpected symbol at line 200 after after "var a ="
-// Unexpected symbol at line 201 after "local b ="
-// Unexpected symbol at line 5 after "var c ="
+// RenamedFile: Unexpected symbol at line 200 after after "var a ="
+// RenamedFile: Unexpected symbol at line 201 after "local b ="
+// FriendlyFileName: Unexpected symbol at line 5 after "var c ="
 ```
 
 #### 2.`#line (START_LINE, START_COL, END_LINE, END_COL, COL_OFFSET) "FILENAME"?`
@@ -137,7 +135,8 @@ After `LINE_NUMBER` a `FILENAME` string enclosed in double or single quotes can 
 ## Pragmas
 - `#pragma`
 
-Pragmas serve as a way to set a subset of `ScriptOptions` from the script itself. This area is yet to be specced but one possible usage would be for example to force table indexing from 0 or 1. In all cases the system running the script should have the last word about whether we honor or ignore the pragma. This could be done with a hook mechanism from which the executing application returns `true/false`. The syntax of pragmas is:
+Pragmas serve as a way to set a subset of `ScriptOptions` from the script itself. This area is yet to be specced but one possible usage would be for example to force table indexing from 0 or 1. Warnings could be suppressed via pragmas as well. 
+The execution application should have the last word about whether we honor or ignore a pragma. This could be done via a hook mechanism from which the executing application returns `true/false`.
 
 ```
 #pragma name(arg1, arg2)
@@ -152,7 +151,7 @@ Only the `name` part is mandatory.
 
 All arguments have to be a simple literals `true`, `false`, a double like `-1` or `3.14` or a string enclosed with single or double quotes like `'yes'`, `"no"`. Pragmas unknown to the interpreter are still validated via the hook mechanism so the executing application can use it for side effects. If the executing application provides no pragmas validation implementation we treat all pragmas as allowed by default.
 
-Pragma handlers are set from `ScriptOptions` and both sync and async versions are supported. If both are supplied then sync option is ignored and async option is used to resolve pragmas.
+Pragma handlers are set from `ScriptOptions`, both sync and async versions are supported. If both are supplied then sync option is ignored and async option is used to resolve pragmas.
 ```cs
 ScriptOptions.PragmaHandler // bool f(string name, params object[] args)
 ScriptOptions.PragmaHandlerAsync // async Task<bool> f(string name, params object[] args)
@@ -161,13 +160,15 @@ ScriptOptions.PragmaHandlerAsync // async Task<bool> f(string name, params objec
 ## Exit
 - `#exit`
 
-This directive can be used to immediatly abort the precomilation and subsequently the compilation as well. Optionally a message can be included, enclosed is a single or double quotes.
+This directive can be used to immediatly abort the precompilation and subsequently the compilation as well. Optionally a message can be included, enclosed is a single or double quotes.
 
 ```cs
 #if LANGVER < 5
     #exit "To run this script WattleScript 5 or newer is required"
 #endif
 ```
+
+Unlike `#error` a different type of exception is produced.
 
 ## Predefined symbols
 - `#LANGVER` - a double corresponding to the WattleScript NuGet version installed on the executing system. Example values: `1.2` or `5`.
