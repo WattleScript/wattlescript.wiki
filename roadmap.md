@@ -44,7 +44,7 @@
 ## Milestone 3 (started 4/6/22)
 
 - [x] declaration hoisting.
-- [ ] implicit "self/this". Spec in draft, see [Implicit this proposal](implicit_this_proposal) for details
+- [x] implicit "self/this". Spec in draft, see [Implicit this proposal](implicit_this_proposal) for details
 - [x] self call with dot instead of double colon. Specced in implicit "self/this".
 - [x] annotations. See [Annotation proposal](Annotation-Proposal) for details.
 - [x] default params. See [#18](../pull/18)
