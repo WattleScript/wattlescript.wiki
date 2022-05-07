@@ -41,7 +41,7 @@
 - [x] `null` as alias for `nil`
 - [x] `this` as alias for `self`
 
-## Milestone 3 (started 4/6/22)
+## Milestone 3 (completed 5/5/22)
 
 - [x] declaration hoisting.
 - [x] implicit "self/this". Spec in draft, see [Implicit this proposal](implicit_this_proposal) for details
@@ -52,6 +52,8 @@
 ## Milestone 4 (in planning)
 - [x] switch
 - [ ] razor-esque syntax, Moonsharp.Templating assembly. See [Razor like templating proposal](razor_like_templating_proposal) for details
+- [ ] preprocesor
+- [ ] first-class ranges
 
 ## Backlog
 - try/catch
