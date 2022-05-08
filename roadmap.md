@@ -52,7 +52,7 @@
 ## Milestone 4 (in planning)
 - [x] switch
 - [ ] razor-esque syntax, Moonsharp.Templating assembly. See [Razor like templating proposal](razor_like_templating_proposal) for details
-- [ ] preprocessor
+- [ ] preprocessor See [Preprocessor proposal](https://github.com/WattleScript/wattlescript/wiki/preprocessor_proposal)
 - [ ] first-class ranges
 - [ ] protomethods
 
