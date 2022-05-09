@@ -16,7 +16,7 @@ _this proposal also removes previous usage of `..` operator as string exclusive 
 
 ## Working with ranges
 
-Ranges can be stored within variables. `DynValue.NewRange(Range range)` can be used to construct a range C# side. Unlike Swift, ranges with lower bound being higher than the high bound are legal. Enumerating such range results in a empty enumerator.
+Ranges can be stored within variables. `DynValue.NewRange(Range range)` can be used to construct a range C# side. Unlike Swift, ranges with lower bound being higher than the high bound are legal. Enumerating such range results in an empty enumerator.
 
 ```cs
 myRange = 2..1
