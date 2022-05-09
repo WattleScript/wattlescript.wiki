@@ -53,7 +53,7 @@
 - [x] switch
 - [ ] razor-esque syntax, Moonsharp.Templating assembly. See [Razor like templating proposal](razor_like_templating_proposal) for details
 - [ ] preprocessor See [Preprocessor proposal](preprocessor_proposal)
-- [ ] first-class ranges See [Ranges proposal](ranges_proposal)
+- [x] first-class ranges See [Ranges proposal](ranges_proposal)
 - [ ] protomethods
 
 ## Backlog
