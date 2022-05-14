@@ -56,7 +56,7 @@
 - [x] first-class ranges See [Ranges proposal](ranges_proposal)
 - [ ] protomethods `"TEST".lower()`
 
-## Milestone 5 (in planning) - FEATURE FREEZE
+## Milestone 5 (in planning) - 1.0 FEATURE FREEZE
 - [ ] class syntax, oop extensions
 - [ ] enums
 
