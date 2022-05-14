@@ -49,12 +49,12 @@
 - [x] annotations. See [Annotation proposal](Annotation-Proposal) for details.
 - [x] default params. See [#18](../pull/18)
 
-## Milestone 4 (in planning)
+## Milestone 4 (started 5/6/22)
 - [x] switch
 - [ ] razor-esque syntax, Moonsharp.Templating assembly. See [Razor like templating proposal](razor_like_templating_proposal) for details
 - [ ] preprocessor See [Preprocessor proposal](preprocessor_proposal)
 - [x] first-class ranges See [Ranges proposal](ranges_proposal)
-- [ ] protomethods
+- [ ] protomethods `"TEST".lower()`
 
 ## Backlog
 - try/catch
