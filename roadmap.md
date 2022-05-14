@@ -57,8 +57,8 @@
 - [ ] protomethods `"TEST".lower()`
 
 ## Milestone 5 (in planning) - FEATURE FREEZE
-- class syntax, oop extensions
-- enums
+- [ ] class syntax, oop extensions
+- [ ] enums
 
 ## Backlog
 - try/catch
