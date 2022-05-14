@@ -56,7 +56,9 @@
 - [x] first-class ranges See [Ranges proposal](ranges_proposal)
 - [ ] protomethods `"TEST".lower()`
 
-## Backlog
-- try/catch
+## Milestone 5 (in planning) - FEATURE FREEZE
 - class syntax, oop extensions
 - enums
+
+## Backlog
+- try/catch
