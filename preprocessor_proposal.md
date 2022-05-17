@@ -1,7 +1,7 @@
 # Preprocessor proposal
 
 ## Symbols
-Symbols are essentially global variables available only in the preprocessor scope. The same rules applies for naming of symbols as for global variables. Values are either `bool`, `string` or `double`. 
+Symbols are essentially global variables available only in the preprocessor scope. The same rules applies for naming of symbols as for global variables. Values are either `bool`, `string`, `double` or `empty`. 
 
 ## Defining symbols
 - `#define` - defines a symbol
