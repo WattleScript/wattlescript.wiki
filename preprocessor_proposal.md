@@ -31,7 +31,6 @@ All `#` directives can contain single line comments `//` which are ignored by th
 #define LOG_LEVEL = "warning" // this setting means something and has some known values blah blah blah... I can use #whatever here and it is ignored
 ```
 
-Multiline comments are not supported.
 
 
 ## Conditional compilation
@@ -68,6 +67,12 @@ Parentheses around expression in `#if`, `#elif`, `#elseif` and `#else if` can be
 // these two are the same
 #if (DEBUG == true)
 #if DEBUG
+```
+
+The existence of a variable can also be checked with the `defined()` operator. This will return true if the value is defined even if the value evaluates to false.
+
+```cs
+#if defined(VARIABLE)
 ```
 
 Multiple branches can be added to the `#if` directive via `#elif`, `#else if`, `#else if` and `#else`. Alias `#elif` is introduced due to it's usage in C# and C. `#if` directive has to end with a `#endif` directive. If no such directive is found it results in a throw.
