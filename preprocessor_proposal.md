@@ -18,7 +18,7 @@ When a symbol is defined and right hand of the definition is ommited, we treat _
 #define MY_SYMBOL
 ```
 
-Multiple definitions can be shorthanded in one line via `,`. This works with both `#define` and `#undefine`.
+Multiple definitions can be shorthanded in one line via `,`. This works with both `#define` and `#undef`.
 ```cs
 #define MY_SYMBOL = false, LOG_LEVEL = "warning", MY_VERSION = '4.0.1'
 #undef MY_SYMBOL, LOG_LEVEL
