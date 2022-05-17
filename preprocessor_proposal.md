@@ -13,7 +13,7 @@ The base way of defining a symbol is to use `#define` followed by one or more wh
 #define MY_SYMBOL 5
 ```
 
-When a symbol is defined and right hand of the definition is ommited, we treat _for comparisons_ it as if the right hand was `= true`.
+When a symbol is defined and right hand of the definition is ommited, we treat _for comparisons_ it as if the right hand was `= true` but the actual value of a symbol is `empty`.
 ```cs
 #define MY_SYMBOL
 ```
