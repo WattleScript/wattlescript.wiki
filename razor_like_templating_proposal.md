@@ -291,3 +291,16 @@ Any text within an explicit escape transition ignores further control characters
 ```
 
 here `@media` would normally mean "render content of variable `media`".
+
+## Explicit preprocessor transition (section added 5/18/22)
+
+This transition is inverse to client `@:` line transition. After `@#` sequence, the rest of line is parsed as server code, including the `#` symbol. There is no way to exit from this transition early.
+
+```
+@#define PI 3.14
+<div>@PI</div>
+```
+
+```
+<div>3.14</div>
+```
