@@ -35,6 +35,15 @@ class C {
 c = new C("arg1") // arguments can be passed regardless of a constructor presence. If no constructor is found, they are ignored silently.
 ``` 
 
+Annotations can be attached to classes.
+
+```
+@MyAnnotation
+class Animal {
+
+}
+```
+
 ### Inheritance
 
 Only single level inheritance is supported.
