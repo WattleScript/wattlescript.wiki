@@ -58,7 +58,7 @@
 
 ## Milestone 5 (in planning) - 1.0 FEATURE FREEZE
 - [ ] class syntax, oop extensions. See [Object oriented extensions proposal](oop_proposal) for details.
-- [ ] enums
+- [ ] enums. See [Enum proposal](enum_proposal) for details.
 - [x] max instructions limit
 
 ## Backlog
