@@ -49,5 +49,5 @@ enum Colors {
  Red
 }
 
-Colors.Red = 10 // throws: Cannot write to enum Colors. Enums are readonly.
+Colors.Red = 10 // throws: Cannot write to enum "Colors". Enums are readonly.
 ```
