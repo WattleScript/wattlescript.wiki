@@ -54,7 +54,7 @@
 - [ ] razor-esque syntax, Moonsharp.Templating assembly. See [Razor like templating proposal](razor_like_templating_proposal) for details
 - [x] preprocessor See [Preprocessor proposal](preprocessor_proposal)
 - [x] first-class ranges See [Ranges proposal](ranges_proposal)
-- [ ] protomethods `"TEST".lower()`
+- [ ] prototype methods `"TEST".lower()`
 
 ## Milestone 5 (in planning) - 1.0 FEATURE FREEZE
 - [ ] class syntax, oop extensions
