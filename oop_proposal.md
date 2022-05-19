@@ -59,7 +59,7 @@ dog = new Dog("rex") // here Dog has no constructor declared. We look for one in
 dog.bark() // rex
 ```
 
-We can call superclass members.
+We can call parent (base) class members.
 
 ```js
 class Animal {
