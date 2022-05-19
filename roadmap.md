@@ -59,6 +59,7 @@
 ## Milestone 5 (in planning) - 1.0 FEATURE FREEZE
 - [ ] class syntax, oop extensions
 - [ ] enums
+- [x] max instructions limit
 
 ## Backlog
 - try/catch
