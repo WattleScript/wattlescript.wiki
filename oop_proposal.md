@@ -148,7 +148,7 @@ class CatDog : Animal with IMeow, IBark {
 catDog = new CatDog()
 ```
 
-Annotations can be attached to mixins. These annotations are then passed on to classes using such mixins.
+Annotations can be attached to mixins. These annotations are then passed on to classes using said mixins.
 
 ```js
 @MyAnnotation("param1")
