@@ -148,3 +148,20 @@ class CatDog : Animal with IMeow, IBark {
 catDog = new CatDog()
 ```
 
+Annotations can be attached to mixins. These annotations are then passed on to classes using such mixins.
+
+```js
+@MyAnnotation("param1")
+mixin IMixin {
+
+}
+
+@MyAnnotation("param1", "param2")
+class C with IMixin { // there are two annotations attached to class C "@MyAnnotation("param1", "param2") and @MyAnnotation("param1")
+
+}
+
+```
+
+Annotations are ordered as `class annotations > base annotations > mixin annotations` to correspond with the syntax `class Class : Base with Mixin`.
+
