@@ -37,7 +37,7 @@ c = new C("arg1") // arguments can be passed regardless of a constructor presenc
 
 Annotations can be attached to classes.
 
-```
+```js
 @MyAnnotation
 class Animal {
 
