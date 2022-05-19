@@ -57,7 +57,7 @@
 - [ ] prototype methods `"TEST".lower()`
 
 ## Milestone 5 (in planning) - 1.0 FEATURE FREEZE
-- [ ] class syntax, oop extensions
+- [ ] class syntax, oop extensions. See [Object oriented extensions proposal](oop_proposal) for details.
 - [ ] enums
 - [x] max instructions limit
 
