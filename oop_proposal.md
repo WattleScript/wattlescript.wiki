@@ -124,7 +124,7 @@ mixin IBark {
 
 class CatDog : Animal with IMeow, IBark {
   bark = () => {
-    return "I am CatDog"
+    return "I am a CatDog"
   }
  
   CatDog = () => {
