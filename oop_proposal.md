@@ -1,0 +1,141 @@
+# Object oriented extensions proposal
+
+### Classes
+
+Defining a class:
+
+```js
+class Dog {
+  var name
+
+  Dog = (name) => {
+   this.name = name
+  }
+
+  bark = () => {
+    return `woof {this.name}`
+  }
+}
+```
+
+Constructors:
+
+```js
+myDog = new Dog("rex")
+myDog.bark() // woof rex
+```
+
+In case constructor is not defined, it is not called.
+
+```js
+class C {
+
+}
+
+c = new C("arg1") // arguments can be passed regardless of a constructor presence. If no constructor is found, they are ignored silently.
+``` 
+
+### Inheritance
+
+Only single level inheritance is supported.
+
+```js
+class Animal {
+  var name
+  bark = () => {
+   print(this.name)
+  }
+
+  Animal = (name) => {
+   this.name = name
+  }
+}
+
+class Dog : Animal {
+
+}
+
+dog = new Dog("rex") // here Dog has no constructor declared. We look for one in parent class, if present.
+dog.bark() // rex
+```
+
+We can call superclass members.
+
+```js
+class Animal {
+ var name
+ Animal = () => {
+  name = "default animal"
+ }
+}
+
+class Dog : Animal {
+ Dog = () => {
+  base() // calls Animal's constructor, arguments can be passed as usual
+ }
+}
+```
+
+This works for non-constructor methods as well. Unlike in constructor, method to be called needs to be specified explicitly as `base.Method()`.
+
+```js
+class C {
+ function X() {
+   return "c"
+ }
+}
+
+class CPP : C {
+ function X() {
+  return `base.X()++`
+ }
+}
+
+c = new C().X() // returns "c++"
+```
+
+### Mixins
+
+Mixins can be used to inject functionality into classes.
+
+```js
+class Animal {
+ bark = () => {
+    return "I am an animal"
+ }
+}
+
+mixin IMeow {
+  meow = () => {
+    return "meow"
+  }
+}
+
+mixin IBark {
+ canWoof = true
+ woof = () => {
+   return "woof"
+ }
+
+ bark = () => {
+   return "I am a dog"
+ }
+}
+
+class CatDog : Animal with IMeow, IBark {
+  bark = () => {
+    return "I am CatDog"
+  }
+ 
+  CatDog = () => {
+     print(bark()) // prints "I am CatDog". While IBark provides an implementation of this method, it is overriden by a local implementation.
+     print(super.bark()) // prints "I am an animal" as provided by Animal parent class
+     print(woof()) // prints "woof" as provided by mixin IBark
+     print(meow()) // prints "meow" as provided by mixin IMeow
+     print(canWoof) // prints "true" as provided by mixin IBark
+  }
+}
+
+catDog = new CatDog()
+```
+
