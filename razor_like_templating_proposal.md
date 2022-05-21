@@ -40,7 +40,7 @@ In this example only `@a` part would be considered as a CLike expression and std
 ```html
 <div>10 > 0 ? "yes" : "no"</div>
 ```
-
+# ## ### 
 ## Explicit expressions
 
 To allow for expressions where spaces are required, explicit expressions exist. They consist of an `@` symbol followed by balanced parenthesis. To execute ternary expression above, the template would need to look like:
@@ -159,7 +159,7 @@ There are three ways to transition from a code block to plaintext:
 
 ## Keywords
 
-1. `@if`, `elseif`, `else if`, `else`, `@switch`
+1. `@if`, `elseif`, `else if`, `else`, `@switch`, `@enum`
 
    ```razor
    @if (10 > 5) {
