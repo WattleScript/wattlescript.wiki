@@ -61,5 +61,5 @@
 - [x] enums. See [Enum proposal](enum_proposal) for details.
 - [x] max instructions limit
 
-## Backlog
+## 2.0 backlog
 - try/catch
