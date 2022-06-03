@@ -56,8 +56,8 @@
 - [x] first-class ranges See [Ranges proposal](ranges_proposal)
 - [x] prototype methods `"TEST".lower()`
 
-## Milestone 5 (in planning) - 1.0 FEATURE FREEZE
-- [ ] class syntax, oop extensions. See [Object oriented extensions proposal](oop_proposal) for details.
+## Milestone 5 (completed 6/3/22) - 1.0 FEATURE FREEZE
+- [x] class syntax, oop extensions. See [Object oriented extensions proposal](oop_proposal) for details.
 - [x] enums. See [Enum proposal](enum_proposal) for details.
 - [x] max instructions limit
 
