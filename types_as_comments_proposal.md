@@ -2,12 +2,14 @@
 
 ## Ambiguity
 
-This proposal conflicts with label declarations for goto.
+This proposal conflicts with label declarations for `goto`.
 
 ```ts
 myLabel: 
 something = 0
 ```
+
+This would be incorrectly considered as `something` being a type of a variable `myLabel`.
 
 Hence we propose a change to label declarations. Labels would be declared as:
 
