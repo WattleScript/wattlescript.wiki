@@ -63,3 +63,4 @@
 
 ## 2.0 backlog
 - try/catch
+- types as comments. See [Types as comments proposal](types_as_comments_proposal) for details.
