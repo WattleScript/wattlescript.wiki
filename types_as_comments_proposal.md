@@ -1,5 +1,25 @@
 # Types as comments proposal
 
+## Ambiguity
+
+This proposal conflicts with label declarations for goto.
+
+```ts
+myLabel: 
+something = 0
+```
+
+Hence we propose a change to label declarations. Labels would be declared as:
+
+```ts
+label myLabel:
+something = 0
+```
+
+`label` keyword has to be prepended before label ident. `goto` is rarely used in modern high level programming and hence the overall impact of syntax change should be minor.
+
+## Specification
+
 `type` as used in this proposal is defined as:
 
 ```ebnf
