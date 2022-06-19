@@ -64,8 +64,8 @@ types can be appended after parameter declaration and after closing `)` in the f
 ```ts
 typedef User {
   Id: number, // property
-  GetFriends: (howMany : number) : List<Friend> // method
-  Filter: (callback : (item : User)) : List<User> // method taking another method as a parameter
+  GetFriends: function (howMany : number) : List<Friend> 
+  Filter: function (callback : function (item : User)) : List<User>
 }
 ```
 
