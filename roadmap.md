@@ -56,11 +56,17 @@
 - [x] first-class ranges See [Ranges proposal](ranges_proposal)
 - [x] prototype methods `"TEST".lower()`
 
-## Milestone 5 (completed 6/3/22) - 1.0 FEATURE FREEZE
+## Milestone 5 (completed 6/3/22) - ~~1.0 FEATURE FREEZE~~
 - [x] class syntax, oop extensions. See [Object oriented extensions proposal](oop_proposal) for details.
 - [x] enums. See [Enum proposal](enum_proposal) for details.
 - [x] max instructions limit
 
-## 2.0 backlog
+## Milestone 6 (started 9/20/22)
+- [x] string lib refactor, remove legacy kopilua interop
+- [ ] `static` fields in classes, `static` classes See [Static classes proposal](static_classes_proposal) for details.
+- [ ] `public`, `private` fields in classes & mixins
+- [ ] generic classes `class C<T1, T2..>`
+
+## backlog
 - try/catch
 - types as comments. See [Types as comments proposal](types_as_comments_proposal) for details.
