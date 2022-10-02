@@ -68,7 +68,7 @@
 - [ ] `public`, `private` fields in classes & mixins
 - [ ] generic classes `class C<T1, T2..>`
 
-## backlog
+## Backlog
 - `using`/`static require` + relaxed quotes around `require`
 - bytecode guards stripping with statically resolved types
 - try/catch
