@@ -63,10 +63,13 @@
 
 ## Milestone 6 (started 9/20/22)
 - [x] string lib refactor, remove legacy kopilua interop
-- [ ] `static` fields in classes, `static` classes See [Static classes proposal](static_classes_proposal) for details.
+- [x] `static` fields in classes, `static` classes See [Static classes proposal](static_classes_proposal) for details.
+- [ ] `sealed` classes
 - [ ] `public`, `private` fields in classes & mixins
 - [ ] generic classes `class C<T1, T2..>`
 
 ## backlog
+- `using`/`static require` + relaxed quotes around `require`
+- bytecode guards stripping with statically resolved types
 - try/catch
-- types as comments. See [Types as comments proposal](types_as_comments_proposal) for details.
+- types ~~as comments~~. See ~~[Types as comments proposal](types_as_comments_proposal) for details~~. Proposal rework pending.
