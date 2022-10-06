@@ -64,6 +64,7 @@
 ## Milestone 6 (started 9/20/22)
 - [x] string lib refactor, remove legacy kopilua interop
 - [x] `static` fields in classes, `static` classes See [Static classes proposal](static_classes_proposal) for details.
+- [ ] support `this` reference in fields
 - [ ] `sealed` classes
 - [ ] `public`, `private` fields in classes & mixins
 - [ ] generic classes `class C<T1, T2..>`
