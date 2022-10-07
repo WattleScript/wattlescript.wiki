@@ -68,11 +68,15 @@
 - [ ] `sealed` classes
 - [ ] `public`, `private` fields in classes & mixins
 
-## Backlog
+## Milestone 7 (in planning)
 - `using`/`static require` + relaxed quotes around `require`
 - `package`/`namespace` on file level
+- `public`/`private` classes
+
+## Milestone 8 (in planning)
 - gradual types
 - generic types, generic classes `class C<T1, T2..>`
-- `public`/`private` classes
+
+## Backlog
 - bytecode optimisation with statically resolved types
 - try/catch
