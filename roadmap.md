@@ -67,10 +67,12 @@
 - [ ] support `this` reference in fields
 - [ ] `sealed` classes
 - [ ] `public`, `private` fields in classes & mixins
-- [ ] generic classes `class C<T1, T2..>`
 
 ## Backlog
 - `using`/`static require` + relaxed quotes around `require`
-- bytecode guards stripping with statically resolved types
+- `package`/`namespace` on file level
+- gradual types
+- generic types, generic classes `class C<T1, T2..>`
+- `public`/`private` classes
+- bytecode optimisation with statically resolved types
 - try/catch
-- types ~~as comments~~. See ~~[Types as comments proposal](types_as_comments_proposal) for details~~. Proposal rework pending.
