@@ -69,7 +69,7 @@
 - [x] `public`, `private` fields, functions in classes & mixins
 
 ## Milestone 7 (in planning)
-- `using`/`static require` + relaxed quotes around `require`
+- `using`/`static require`
 - `package`/`namespace` on file level
 
 ## Milestone 8 (in planning)
