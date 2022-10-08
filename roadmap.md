@@ -71,7 +71,6 @@
 ## Milestone 7 (in planning)
 - `using`/`static require` + relaxed quotes around `require`
 - `package`/`namespace` on file level
-- `public`/`internal` classes, mixins, enums
 
 ## Milestone 8 (in planning)
 - gradual types
@@ -79,4 +78,6 @@
 
 ## Backlog
 - bytecode optimisation with statically resolved types
+- `private static` fields in classes
+- `public`/`internal` classes, mixins, enums
 - try/catch
