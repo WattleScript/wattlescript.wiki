@@ -71,7 +71,7 @@
 ## Milestone 7 (in planning)
 - `using`/`static require` + relaxed quotes around `require`
 - `package`/`namespace` on file level
-- `public`/`private` classes, mixins, enums
+- `public`/`internal` classes, mixins, enums
 
 ## Milestone 8 (in planning)
 - gradual types
