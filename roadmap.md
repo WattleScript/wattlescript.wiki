@@ -66,7 +66,7 @@
 - [x] `static` fields in classes, `static` classes See [Static classes proposal](static_classes_proposal) for details.
 - [x] support `this` reference in fields
 - [ ] `sealed` classes
-- [ ] `public`, `private` fields, functions in classes & mixins
+- [x] `public`, `private` fields, functions in classes & mixins
 
 ## Milestone 7 (in planning)
 - `using`/`static require` + relaxed quotes around `require`
