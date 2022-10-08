@@ -51,7 +51,7 @@
 
 ## Milestone 4 (started 5/6/22)
 - [x] switch
-- [ ] razor-esque syntax, Moonsharp.Templating assembly. See [Razor like templating proposal](razor_like_templating_proposal) for details
+- [ ] razor-esque syntax, templating library. See [Razor like templating proposal](razor_like_templating_proposal) for details
 - [x] preprocessor See [Preprocessor proposal](preprocessor_proposal)
 - [x] first-class ranges See [Ranges proposal](ranges_proposal)
 - [x] prototype methods `"TEST".lower()`
