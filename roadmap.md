@@ -65,8 +65,9 @@
 - [x] string lib refactor, remove legacy kopilua interop
 - [x] `static` fields in classes, `static` classes See [Static classes proposal](static_classes_proposal) for details.
 - [x] support `this` reference in fields
-- [ ] `sealed` classes
+- [x] `sealed` classes
 - [x] `public`, `private` fields, functions in classes & mixins
+- [x] allow class fields declaration without explicit assignment (implicit `nil` value) `class C { private a, b, c }`
 
 ## Milestone 7 (in planning)
 - `using`/`static require`
