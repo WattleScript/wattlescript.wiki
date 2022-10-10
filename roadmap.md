@@ -67,8 +67,8 @@
 - [x] support `this` reference in fields
 - [x] `sealed` classes
 - [x] `public`, `private` fields, functions in classes & mixins
-- [ ] allow class fields declaration without explicit assignment (implicit `nil` value) `class C { private a, b, c }`
-- [ ] expose class/mixin shape in public API
+- [x] allow class fields declaration without explicit assignment (implicit `nil` value) `class C { private a, b, c }`
+- [x] expose class/mixin shape in public API
 
 ## Milestone 7 (in planning)
 - `using`/`static require`
