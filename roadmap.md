@@ -61,7 +61,7 @@
 - [x] enums. See [Enum proposal](enum_proposal) for details.
 - [x] max instructions limit
 
-## Milestone 6 (started 9/20/22)
+## Milestone 6 (completed 10/10/22)
 - [x] string lib refactor, remove legacy kopilua interop
 - [x] `static` fields in classes, `static` classes See [Static classes proposal](static_classes_proposal) for details.
 - [x] support `this` reference in fields
