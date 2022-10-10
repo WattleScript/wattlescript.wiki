@@ -71,6 +71,7 @@
 - [x] expose class/mixin shape in public API
 
 ## Milestone 7 (in planning)
+- improve default `tostring()` implementation of classes, mixins and enums
 - `using`/`static require`
 - `package`/`namespace` on file level
 
